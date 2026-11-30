@@ -1,0 +1,17 @@
+Package: com.aries.touchflow
+Name: TouchFlow
+Description: Lua-driven touch automation with a legacy-compatible HTTP server.
+Maintainer: aries
+Author: aries
+Section: Utilities
+Depends: firmware (>= 16.0), ellekit (>= 1.2), uikittools
+Architecture: iphoneos-arm64
+Version: 1.0.0-1
+Installed-Size: 7036
+Filename: ./pool/com.aries.touchflow_1.0.0-1_iphoneos-arm64.deb
+Size: 2110370
+MD5sum: 1bd4c3e548673236fd4f03716b1b560d
+SHA1: e31e736a864710845399b5fbbdc8eb5badfd84f9
+SHA256: 3ba6506efa10c6ed6925340c7d0aa4f165ee4aead7beeae48f31912b4147e812
+SHA512: 9165a16f43c71810a50b354db3dfa562ca2fd62c55e6962aea8cc045a9317f637904f3b2dc26ffa4679debeb8a821a185a6c2f64631aba6aed77baf7cd99e6e4
+
