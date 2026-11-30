@@ -6,12 +6,12 @@ Author: aries
 Section: Utilities
 Depends: firmware (>= 16.0), ellekit (>= 1.2), uikittools
 Architecture: iphoneos-arm64
-Version: 1.0.0-1
+Version: 1.0.0-2
 Installed-Size: 7036
-Filename: ./pool/com.aries.touchflow_1.0.0-1_iphoneos-arm64.deb
-Size: 2110370
-MD5sum: 1bd4c3e548673236fd4f03716b1b560d
-SHA1: e31e736a864710845399b5fbbdc8eb5badfd84f9
-SHA256: 3ba6506efa10c6ed6925340c7d0aa4f165ee4aead7beeae48f31912b4147e812
-SHA512: 9165a16f43c71810a50b354db3dfa562ca2fd62c55e6962aea8cc045a9317f637904f3b2dc26ffa4679debeb8a821a185a6c2f64631aba6aed77baf7cd99e6e4
+Filename: ./pool/com.aries.touchflow_1.0.0-2_iphoneos-arm64.deb
+Size: 2110480
+MD5sum: be5206a455829c1dac1d663e0bd74fca
+SHA1: 1e0f446358e0422128831b35e647752795ee0940
+SHA256: 68594873f69f3eea4d5a62723ac10b987a331eae3cf1a0b7cf8a5253119063f2
+SHA512: 385709c2e1016b3b5e74ba0a1b67ff2cc8bc5199e9be1a6a671658cd0df3845928c46aca37e8966b91345bda5268e2a400351490ce63e8e11f55ddbec93af5d3
 
